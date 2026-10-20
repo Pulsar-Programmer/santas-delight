@@ -6,7 +6,7 @@ as @e[tag=new]:
 
     data modify storage santas_delight:temp rotation set from entity @s Rotation[1]
     if data storage santas_delight:temp {rotation:-90f}:
-        store result score #rotation temp random value 0..4
+        store result score #rotation temp random value 0..3
         for i in range(0, 4):
             r = i * 90
             if score #rotation temp matches i data modify entity @s Rotation[0] set value r
