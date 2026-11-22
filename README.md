@@ -1,107 +1,49 @@
-<div align="center">
+# Santa's Delight
 
-# 🎅 Santa's Delight
+Adds lots of new Christmas decorations into Minecraft!
 
-This datapack adds lots of new Christmas decorations to your Minecraft world!
-
-</div>
-
-## ✨ Features
-
-### 🎁 Presents
-
-Fully functional gift boxes that can hold a single item.
-Great for servers, advent calendars, or hidden surprises.
-
-### 🎄 Christmas Tree
-
-Simply bonemeal a potted spruce sapling to grow a mini tree for your home.
-Can be decorated with ornaments for extra festivity.
-
-### 🏠 Other Decorations
-
-**String Lights** – hang glowing lights anywhere
-
-**Garland** – perfect for walls, mantles, and cozy builds
-
-**Wreath** – a classic holiday touch for doorways
-
-**Big Candy Cane** – sweet striped decoration block
-
-**Stockings** – can hold an item, just like real stockings
-
-## 📥 Installation
-
-1. Download the [datapack](https://modrinth.com/project/santas-delight) and the [resource pack](https://modrinth.com/project/santas-delight/versions) from Modrinth.
-
-2. Open your world folder.
-
-3. Drop the ZIP file directly into the datapacks folder.
-
-4. Start the world (or run /reload on a server).
-
-5. Enable the included resource pack.
-
-6. Enjoy the festive decorations!
-
-## 🧾 **Recipes**
+## Recipes
 
 <details>
-  <summary>Tree Decorations</summary>
-
-![Tree Decorations](https://github.com/foxeddev/santas-delight/blob/main/assets/recipes/tree_decorations.png?raw=true)
-
+<summary>Tree Decorations</summary>
+<img src="https://github.com/foxeddev/santas-delight/blob/main/assets/recipes/tree_decorations.png?raw=true" alt="Crafting grid showing a string in the top center, three gold nuggets in a horizontal line in the middle and green, yellow and red dye in the bottom row, resulting in three accordingly colored baubles.">
 </details>
 
 <details>
-  <summary>Wreath</summary>
-
-![Wreath](https://github.com/foxeddev/santas-delight/blob/main/assets/recipes/wreath.png?raw=true)
-
+<summary>Wreath</summary>
+<img src="https://github.com/foxeddev/santas-delight/blob/main/assets/recipes/wreath.png?raw=true" alt="Crafting grid with four spruce leaves in a ring shape and a sweetberry branch in the center resulting in a wreath.">
 </details>
 
 <details>
-  <summary>Garland</summary>
-
-![Garland](https://github.com/foxeddev/santas-delight/blob/main/assets/recipes/garland.png?raw=true)
-
+<summary>Garland</summary>
+<img src="https://github.com/foxeddev/santas-delight/blob/main/assets/recipes/garland.png?raw=true" alt="Crafting grid with three spruce leaves in a U shape and a sweetberry branch in the center, resulting in a garland.">
 </details>
 
 <details>
-  <summary>String Lights</summary>
-
-![String Lights](https://github.com/foxeddev/santas-delight/blob/main/assets/recipes/lights.png?raw=true)
-
+<summary>String Lights</summary>
+<img src="https://github.com/foxeddev/santas-delight/blob/main/assets/recipes/lights.png?raw=true" alt="Crafting grid with a string in the top center and green, red and yellow stained glass in the middle row, resulting in string lights.">
 </details>
 
 <details>
-  <summary>Red Stocking</summary>
-
-![Red Stocking](https://github.com/foxeddev/santas-delight/blob/main/assets/recipes/stocking_red.png?raw=true)
-
+<summary>Red Stocking</summary>
+<img src="https://github.com/foxeddev/santas-delight/blob/main/assets/recipes/stocking_red.png?raw=true" alt="Crafting grid with a white wool block in the center and a red wool block in the bottom right, resulting in a red stocking.">
 </details>
 
 <details>
-  <summary>Green Stocking</summary>
-
-![Green Stocking](https://github.com/foxeddev/santas-delight/blob/main/assets/recipes/stocking_green.png?raw=true)
-
+<summary>Green Stocking</summary>
+<img src="https://github.com/foxeddev/santas-delight/blob/main/assets/recipes/stocking_green.png?raw=true" alt="Crafting grid with a white wool block in the center and a green wool block in the bottom right, resulting in a green stocking.">
 </details>
 
 <details>
-  <summary>Gift</summary>
-
-![Gift](https://github.com/foxeddev/santas-delight/blob/main/assets/recipes/gift.png?raw=true)
-
+<summary>Gift</summary>
+<img src="https://github.com/foxeddev/santas-delight/blob/main/assets/recipes/gift.png?raw=true" alt="Crafting grid with eight sheets of paper arranged in a square shape, resulting in a red gift box with a yellow ribbon.">
 </details>
 
 <details>
-  <summary>Candy Cane</summary>
-
-![Candy Cane](https://github.com/foxeddev/santas-delight/blob/main/assets/recipes/candy_cane.png?raw=true)
-
+<summary>Candy Cane</summary>
+<img src="https://github.com/foxeddev/santas-delight/blob/main/assets/recipes/candy_cane.png?raw=true" alt="Crafting grid with sugar in the top and bottom center and red dye in the middle, resulting in a candy cane.">
 </details>
 
-## 📦 Credits
+## Credits
 
-Most textures and models used in this datapack are from an outdated [Christmas datapack](https://www.planetminecraft.com/data-pack/christmas-decorations-for-minecraft/) by [BronGhast014](https://bronghast014.github.io/home.html).
+This is an updated and improved version of the [Christmas Decorations for Minecraft](https://www.planetminecraft.com/data-pack/christmas-decorations-for-minecraft/) data pack by [BronGhast014](https://bronghast014.github.io/home.html).
