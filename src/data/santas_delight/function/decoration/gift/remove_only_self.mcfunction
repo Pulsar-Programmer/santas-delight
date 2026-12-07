@@ -1,2 +1,0 @@
-function ./spawn
-kill @s
