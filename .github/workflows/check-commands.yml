@@ -21,4 +21,4 @@ jobs:
           pip install -r requirements.txt
 
       - name: Build with beet
-        run: beet build
+        run: python package_mod.py

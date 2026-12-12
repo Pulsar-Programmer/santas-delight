@@ -1,7 +1,7 @@
 {
   "id": "santas_delight",
   "name": "Santa's Delight",
-  "version": "1.2.1",
+  "version": "1.2.1+mc26.4",
   "description": "This datapack adds lots of new Christmas decorations to your Minecraft world!",
   "author": "FoxedDev",
   "output": "build",
@@ -12,32 +12,23 @@
     "load": [
       "src"
     ],
-    "pack_format": 71,
-    "supported_formats": {
-      "min_inclusive": 71,
-      "max_inclusive": 94.1
-    },
-    "min_format": 71,
-    "max_format": 94.1
+    "pack_format": 129,
+    "min_format": 129,
+    "max_format": 129
   },
   "resource_pack": {
     "load": [
       "src"
     ],
-    "pack_format": 55,
-    "supported_formats": {
-      "min_inclusive": 55,
-      "max_inclusive": 75
-    },
-    "min_format": 55,
-    "max_format": 75
+    "pack_format": 104,
+    "min_format": 104,
+    "max_format": 104
   },
   "pipeline": [
     "build.main",
     "plugins.pack_install",
     "plugins.advancement_icon",
     "mecha",
-    "plugins.output_zip",
     "plugins.fix_unicode"
   ]
 }

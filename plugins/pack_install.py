@@ -61,6 +61,9 @@ def pack_install(ctx: Context, opts: PackInstallOptions):
         )
 
     # Functions
+    # This pack defines install and uninstall directly, without function tags.
+    if not opts.install_function_tag and not opts.uninstall_function_tag:
+        return
     if not ctx.data.functions.get(install_function_path):
         ctx.data.functions[install_function_path] = Function()
     ctx.data.functions[install_function_path].prepend(
